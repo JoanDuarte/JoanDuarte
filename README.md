@@ -1,25 +1,19 @@
 # Joan Duarte
 
-I build products where AI, software and interface design meet. I dropped out at 21 to start a cryptocurrency mining company, and a few years later got tired of delegating the actual building, so I taught myself to code. Most of my work since then lives in private repos. If you want to see the code, ask.
+Software for the physical commodity trade. Rosario, Argentina.
 
-## What I'm building
+**Now**
+- [Catherby](https://catherby.app/en): agents that check a crop farm's grain settlements against its contracts and delivery records. Two paying customers. Co-founded with [Franco Quattroqui](https://github.com/francoquattroqui).
+- [lc-checker](https://github.com/JoanDuarte/lc-checker): checks letter-of-credit drafts, MT707 amendments and shipping documents under UCP 600 / ISBP 821. [Demo](https://lc-checker.joanduarte.workers.dev)
+- [grain-lineups](https://github.com/JoanDuarte/grain-lineups): Argentina's daily grain vessel line-ups as versioned data, with congestion per terminal and an MCP server. [Demo](https://grain-lineups.joanduarte.workers.dev)
 
-**[Catherby](https://catherby.app/en)** is an agentic operating system for a farm's back office. Farmers send invoices, documents, photos and voice notes through WhatsApp, email or the web. Our agents record purchases, track costs and stock, check grain settlements and prepare the work that needs to go out. The goal is more time in the field and less time in the office.
+**Shipped in 2026**
+- [Verelyn](https://verelyn.com): a daily news briefing written by agents, USD 19 a month. First paying customer 12 days after the first commit.
+- [Privé](https://heyprive.com): a creator storefront inside [Telegram](https://t.me/heyprivebot), paid through Mercado Pago, crypto or bank transfer.
+- [Flare](https://heyflare.app): voice-first social app on the [App Store](https://apps.apple.com/us/app/id6758351023). No. 3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9). Paused July 2026.
+- [Stevay](https://stevay.com): back-office agents for a construction company. Stopped.
 
-I co-founded Catherby with [Franco Quattroqui](https://github.com/francoquattroqui). I build and maintain the web app, backend and agents. We're starting with crop farms in Argentina.
+**Before**
+[Inception Crypto](https://instagram.com/inception.crypto) (Bitcoin mining for clients, about 150 ASICs, since 2020) · [DL3ARN](https://dl3arn.vercel.app) · [Clikan](https://apps.apple.com/us/app/clikan-capture-your-real-life/id6754784652) · Aequsy · Bloorfy
 
-## Other products I've built
-
-**[Flare](https://heyflare.app)** is a voice-based social app I co-founded and built. I built the iOS app and backend using Expo and React Native, Supabase, Gemini and ElevenLabs. We paused development in July 2026.
-
-**[Verelyn](https://verelyn.com)** is a newsroom built around one reader. Journalist agents read your sources every morning, fold four reports of the same thing into one event with its sources attached, and send a single briefing at 07:00. Next.js on Vercel, the AI Gateway so each task goes to the model that fits it, Firecrawl to read the web, Resend to deliver.
-
-**[Privé](https://heyprive.com)** is a Telegram-native storefront for creators. They sell content, calls and group access without leaving Telegram, and get paid through Mercado Pago, crypto or bank transfer, straight into their own account. Fastify, grammY and Drizzle on Postgres.
-
-## Before that
-
-Stevay put AI agents inside the back office of construction companies. We shipped it, then stopped taking it forward. DL3ARN was blockchain traceability for academic credentials, and the crypto bear market killed it. Clikan, Aequsy and Bloorfy are how I learned to code: each one failed as a product and worked as an education.
-
-## Elsewhere
-
-[joanduarte.com](https://joanduarte.com) · [@jotyduarte](https://x.com/jotyduarte) · [LinkedIn](https://www.linkedin.com/in/joanmateoduarte/)
+[joanduarte.com](https://joanduarte.com) · [LinkedIn](https://www.linkedin.com/in/joanduarte) · [X](https://x.com/jotyduarte)
