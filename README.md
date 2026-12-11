@@ -8,7 +8,7 @@ Software for the physical commodity trade. Rosario, Argentina.
 - [grain-lineups](https://github.com/JoanDuarte/grain-lineups): Argentina's daily grain vessel line-ups as versioned data, with congestion per terminal and an MCP server. [Demo](https://grain-lineups.joanduarte.workers.dev)
 
 **Shipped in 2026**
-- [Verelyn](https://verelyn.com): a daily news briefing written by agents, USD 19 a month. First paying customer 12 days after the first commit.
+- [Verelyn](https://verelyn.com): a daily news briefing written by agents, USD 19 a month.
 - [Privé](https://heyprive.com): a creator storefront inside [Telegram](https://t.me/heyprivebot), paid through Mercado Pago, crypto or bank transfer.
 - [Flare](https://heyflare.app): voice-first social app on the [App Store](https://apps.apple.com/us/app/id6758351023). No. 3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9). Paused July 2026.
 - [Stevay](https://stevay.com): back-office agents for small businesses. Active, two paying clients.
