@@ -11,7 +11,7 @@ Software for the physical commodity trade. Rosario, Argentina.
 - [Verelyn](https://verelyn.com): a daily news briefing written by agents, USD 19 a month. First paying customer 12 days after the first commit.
 - [Privé](https://heyprive.com): a creator storefront inside [Telegram](https://t.me/heyprivebot), paid through Mercado Pago, crypto or bank transfer.
 - [Flare](https://heyflare.app): voice-first social app on the [App Store](https://apps.apple.com/us/app/id6758351023). No. 3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9). Paused July 2026.
-- [Stevay](https://stevay.com): back-office agents for a construction company. Stopped.
+- [Stevay](https://stevay.com): back-office agents for small businesses. Active, two paying clients.
 
 **Before**
 [Inception Crypto](https://instagram.com/inception.crypto) (Bitcoin mining for clients, about 150 ASICs, since 2020) · [DL3ARN](https://dl3arn.vercel.app) · [Clikan](https://apps.apple.com/us/app/clikan-capture-your-real-life/id6754784652) · Aequsy · Bloorfy
