@@ -14,8 +14,8 @@ Every weekday NABSA publishes the Gran Rosario vessel line-up as a PDF. This sto
 
 Bug fixes only, each with a test.
 
-- Merged: [pandas_market_calendars #564](https://github.com/rsheftel/pandas_market_calendars/pull/564) (ICE early close on Juneteenth), [elevenlabs/packages #789](https://github.com/elevenlabs/packages/pull/789) (`onAudioAlignment` on the WebRTC transport)
-- In review: [nautilus_trader #5945](https://github.com/nautechsystems/nautilus_trader/pull/5945) (bracket entry reopening after exits close), [Electricity Maps #9013](https://github.com/electricitymaps/electricitymaps-contrib/pull/9013) and [#9025](https://github.com/electricitymaps/electricitymaps-contrib/pull/9025) (ISO New England batteries, Bolivia's new CNDC API), [Strands Agents harness-sdk #7231](https://github.com/strands-agents/harness-sdk/pull/7231) and five fixes to the Rust [shell](https://github.com/strands-agents/shell/pulls?q=author%3AJoanDuarte) (`${10}`, `i64::MIN / -1`, `printf`, `shift`, `sleep`)
+- Merged: [Electricity Maps #9013](https://github.com/electricitymaps/electricitymaps-contrib/pull/9013) and [#9025](https://github.com/electricitymaps/electricitymaps-contrib/pull/9025) (ISO New England batteries, Bolivia's new CNDC API), [pandas_market_calendars #564](https://github.com/rsheftel/pandas_market_calendars/pull/564) (ICE early close on Juneteenth), [elevenlabs/packages #789](https://github.com/elevenlabs/packages/pull/789) (`onAudioAlignment` on the WebRTC transport)
+- In review: [nautilus_trader #5945](https://github.com/nautechsystems/nautilus_trader/pull/5945) (bracket entry reopening after exits close), [Strands Agents harness-sdk #7231](https://github.com/strands-agents/harness-sdk/pull/7231) and five fixes to the Rust [shell](https://github.com/strands-agents/shell/pulls?q=author%3AJoanDuarte) (`${10}`, `i64::MIN / -1`, `printf`, `shift`, `sleep`)
 
 ### Products
 
