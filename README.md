@@ -11,9 +11,9 @@ I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com), a softwar
 
 ### Open source
 
-11 bug fixes merged in 7 projects:
+12 bug fixes merged in 7 projects:
 
-- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 4 fixes: [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
+- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 5 fixes: [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
 - [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · [#61027](https://github.com/BerriAI/litellm/pull/61027)
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · [#472](https://github.com/strands-agents/shell/pull/472)
 - [ElevenLabs](https://github.com/elevenlabs/packages) · voice AI · [#789](https://github.com/elevenlabs/packages/pull/789)
