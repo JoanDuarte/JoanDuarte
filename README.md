@@ -11,10 +11,10 @@ I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com), a softwar
 
 ### Open source
 
-10 bug fixes merged in 6 projects, plus one in LiteLLM as co-author:
+11 bug fixes merged in 7 projects:
 
 - [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 4 fixes: [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
-- [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · [#61027](https://github.com/BerriAI/litellm/pull/61027) (co-author)
+- [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · [#61027](https://github.com/BerriAI/litellm/pull/61027)
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · [#472](https://github.com/strands-agents/shell/pull/472)
 - [ElevenLabs](https://github.com/elevenlabs/packages) · voice AI · [#789](https://github.com/elevenlabs/packages/pull/789)
 - [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) · trading engine · [#5945](https://github.com/nautechsystems/nautilus_trader/pull/5945)
