@@ -11,14 +11,15 @@ I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com), a softwar
 
 ### Open source
 
-16 bug fixes merged in 7 projects:
+18 bug fixes merged in 8 projects:
 
-- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 7 fixes: [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
+- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 8 fixes: [#80946](https://github.com/stablyai/orca/pull/80946), [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
 - [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · 2 fixes: [#61703](https://github.com/BerriAI/litellm/pull/61703), [#61027](https://github.com/BerriAI/litellm/pull/61027)
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · 2 fixes: [#466](https://github.com/strands-agents/shell/pull/466), [#472](https://github.com/strands-agents/shell/pull/472)
 - [ElevenLabs](https://github.com/elevenlabs/packages) · voice AI · [#789](https://github.com/elevenlabs/packages/pull/789)
 - [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) · trading engine · [#5945](https://github.com/nautechsystems/nautilus_trader/pull/5945)
 - [Electricity Maps](https://github.com/electricitymaps/electricitymaps-contrib) · live carbon data for grids · 2 fixes: [#9013](https://github.com/electricitymaps/electricitymaps-contrib/pull/9013), [#9025](https://github.com/electricitymaps/electricitymaps-contrib/pull/9025)
+- [docx-editor](https://github.com/eigenpal/docx-editor) · Word editor for the web · [#3226](https://github.com/eigenpal/docx-editor/pull/3226)
 - [pandas_market_calendars](https://github.com/rsheftel/pandas_market_calendars) · exchange calendars · [#564](https://github.com/rsheftel/pandas_market_calendars/pull/564)
 
 ### Open tools for commodity trading
