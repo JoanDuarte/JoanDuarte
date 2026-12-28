@@ -21,10 +21,10 @@ Before Stevay: [Inception Crypto](https://instagram.com/inception.crypto) (we ra
 
 ### Open source
 
-I like helping fix bugs in projects I use or find interesting. 21 fixes merged in 8 projects:
+I like helping fix bugs in projects I use or find interesting. 22 fixes merged in 8 projects:
 
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · 2 fixes: [#466](https://github.com/strands-agents/shell/pull/466), [#472](https://github.com/strands-agents/shell/pull/472)
-- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 11 fixes: [#89615](https://github.com/stablyai/orca/pull/89615), [#89569](https://github.com/stablyai/orca/pull/89569), [#89564](https://github.com/stablyai/orca/pull/89564), [#80946](https://github.com/stablyai/orca/pull/80946), [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
+- [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 12 fixes: [#89940](https://github.com/stablyai/orca/pull/89940), [#89615](https://github.com/stablyai/orca/pull/89615), [#89569](https://github.com/stablyai/orca/pull/89569), [#89564](https://github.com/stablyai/orca/pull/89564), [#80946](https://github.com/stablyai/orca/pull/80946), [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
 - [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · 2 fixes: [#61703](https://github.com/BerriAI/litellm/pull/61703), [#61027](https://github.com/BerriAI/litellm/pull/61027)
 - [EigenPal](https://github.com/eigenpal/docx-editor) (YC W26) · Word editor for the web · [#3226](https://github.com/eigenpal/docx-editor/pull/3226)
 - [ElevenLabs](https://github.com/elevenlabs/packages) · voice AI · [#789](https://github.com/elevenlabs/packages/pull/789)
