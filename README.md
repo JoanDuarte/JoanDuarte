@@ -1,17 +1,27 @@
 # Joan Duarte
 
-I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com), a software studio. Our main product is [Catherby](https://catherby.app/en), agents that run a farm's back office over WhatsApp. I also fix bugs in open source.
+I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com/en), a software studio. We build custom software and AI agents for companies in agriculture, industry, retail and construction. I talk to the customers and lead engineering, from the first meeting to production.
 
 ### Products
 
-- **[Stevay](https://stevay.com)** · Our studio, since 2025. Custom software, automation and AI agents for companies.
 - **[Catherby](https://catherby.app/en)** · TypeScript, Postgres. Agents that run a farm's back office: sales, stock, partners, payroll. They ask a human before they move money.
 - **[Flare](https://heyflare.app)** · React Native (Expo), LiveKit, ElevenLabs. Voice-first social app on iOS and Android. #3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9).
-- Before: [Inception Crypto](https://instagram.com/inception.crypto) (we ran 150 Bitcoin miners), [Clikan](https://apps.apple.com/us/app/clikan-capture-your-real-life/id6754784652), [DL3ARN](https://dl3arn.vercel.app), Verelyn, Privé, Aequsy.
+- **[Verelyn](https://verelyn.com)** (closed in 2026) · TypeScript, Postgres, MCP. A newsroom of AI agents built around one reader. They compared every report of the same event and sent a briefing at 7 am with its sources.
+
+### Clients
+
+- **[RiderX Motos](https://riderxmotos.com)** · Motorcycle dealership. CRM, online store and ads.
+- **[Serrat](https://serratsrl.com.ar)** · Car parts factory. We automated its purchase and sales orders.
+- **Puerto Femos** · Industrial belts. We automated how belts are cut and made to order.
+- **[La Cortinería](https://lacortineriadeco.com)** · Made-to-measure curtains. The system that runs its sales: supplier prices, quotes, orders, a WhatsApp agent and QR payments.
+- **[Duamak](https://duamak.com.ar)** · Construction company. Website, ERP integration, ads, and a WhatsApp agent that answers every lead they bring.
+- **[ObraYa](https://obraya.ar)** · For an architect. Contractors describe a job on WhatsApp and get a quote to approve.
+
+Before Stevay: [Inception Crypto](https://instagram.com/inception.crypto) (we ran 150 Bitcoin miners) and [DL3ARN](https://dl3arn.vercel.app) (verifiable academic credentials).
 
 ### Open source
 
-18 bug fixes merged in 8 projects:
+I like helping fix bugs in projects I use or find interesting. 18 fixes merged in 8 projects:
 
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · 2 fixes: [#466](https://github.com/strands-agents/shell/pull/466), [#472](https://github.com/strands-agents/shell/pull/472)
 - [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 8 fixes: [#80946](https://github.com/stablyai/orca/pull/80946), [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
