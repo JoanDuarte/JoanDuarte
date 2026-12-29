@@ -21,12 +21,12 @@ Before Stevay: [Inception Crypto](https://instagram.com/inception.crypto) (we ra
 
 ### Open source
 
-I like helping fix bugs in projects I use or find interesting. 26 fixes merged in 8 projects:
+I like helping fix bugs in projects I use or find interesting. 27 fixes merged in 8 projects:
 
 - [Strands Agents](https://github.com/strands-agents/shell) · AWS's SDK for AI agents · 2 fixes: [#466](https://github.com/strands-agents/shell/pull/466), [#472](https://github.com/strands-agents/shell/pull/472)
 - [Orca](https://github.com/stablyai/orca) (YC W22) · app for running AI agents · 15 fixes: [#90266](https://github.com/stablyai/orca/pull/90266), [#90182](https://github.com/stablyai/orca/pull/90182), [#90108](https://github.com/stablyai/orca/pull/90108), [#89940](https://github.com/stablyai/orca/pull/89940), [#89615](https://github.com/stablyai/orca/pull/89615), [#89569](https://github.com/stablyai/orca/pull/89569), [#89564](https://github.com/stablyai/orca/pull/89564), [#80946](https://github.com/stablyai/orca/pull/80946), [#81221](https://github.com/stablyai/orca/pull/81221), [#81226](https://github.com/stablyai/orca/pull/81226), [#81016](https://github.com/stablyai/orca/pull/81016), [#80816](https://github.com/stablyai/orca/pull/80816), [#80697](https://github.com/stablyai/orca/pull/80697), [#79116](https://github.com/stablyai/orca/pull/79116), [#78961](https://github.com/stablyai/orca/pull/78961)
 - [LiteLLM](https://github.com/BerriAI/litellm) (YC W23) · one API for every AI model · 3 fixes: [#61506](https://github.com/BerriAI/litellm/pull/61506), [#61703](https://github.com/BerriAI/litellm/pull/61703), [#61027](https://github.com/BerriAI/litellm/pull/61027)
-- [EigenPal](https://github.com/eigenpal/docx-editor) (YC W26) · Word editor for the web · [#3226](https://github.com/eigenpal/docx-editor/pull/3226)
+- [EigenPal](https://github.com/eigenpal/docx-editor) (YC W26) · Word editor for the web · [#3226](https://github.com/eigenpal/docx-editor/pull/3226), [#3268](https://github.com/eigenpal/docx-editor/pull/3268)
 - [ElevenLabs](https://github.com/elevenlabs/packages) · voice AI · [#789](https://github.com/elevenlabs/packages/pull/789)
 - [nautilus_trader](https://github.com/nautechsystems/nautilus_trader) · trading engine · [#5945](https://github.com/nautechsystems/nautilus_trader/pull/5945)
 - [Electricity Maps](https://github.com/electricitymaps/electricitymaps-contrib) · live carbon data for grids · 2 fixes: [#9013](https://github.com/electricitymaps/electricitymaps-contrib/pull/9013), [#9025](https://github.com/electricitymaps/electricitymaps-contrib/pull/9025)
