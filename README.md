@@ -40,13 +40,13 @@ I like helping fix bugs in projects I use or find interesting. 43 fixes merged i
 
 ### Open tools for commodity trading
 
-**[lc-checker](https://github.com/JoanDuarte/lc-checker)** · Python · [demo](https://lc-checker.joanduarte.workers.dev)
+**[lc-checker](https://github.com/JoanDuarte/lc-checker)** · Python · [demo](https://lc-checker.joanduarte.workers.dev)\
 Reads a letter of credit the way an operations desk does. Reviews the MT700 draft, applies the MT707 amendments in order, checks the shipping documents under UCP 600 / ISBP 821, and prices presenting as-is against fixing first. On the sample trade it finds the 4 discrepancies a bank would refuse, in a fraction of a second. Rules engine, plus an MCP server.
 
-**[grain-lineups](https://github.com/JoanDuarte/grain-lineups)** · TypeScript, Cloudflare Workers · [demo](https://grain-lineups.joanduarte.workers.dev)
+**[grain-lineups](https://github.com/JoanDuarte/grain-lineups)** · TypeScript, Cloudflare Workers · [demo](https://grain-lineups.joanduarte.workers.dev)\
 Every weekday NABSA publishes the Gran Rosario vessel line-up as a PDF. This stores each edition as a version, computes what changed (sailed, new, ETA moved) and serves it as a web page, a JSON API and an MCP server for Claude.
 
 ### For fun
 
-**[home-lights](https://github.com/JoanDuarte/home-lights)** · Python, YOLO
+**[home-lights](https://github.com/JoanDuarte/home-lights)** · Python, YOLO\
 A camera sees where I am in my room, two bulbs follow, and they learn when I correct them by hand.
