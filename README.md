@@ -2,6 +2,10 @@
 
 I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com/en), a software studio. We build custom software and AI agents for companies in agriculture, industry, retail and construction. I talk to the customers and lead engineering, from the first meeting to production.
 
+### How I work
+
+With a team of AI agents on [Orca](https://github.com/stablyai/orca). They follow [jdstack](https://github.com/JoanDuarte/jdstack), [pstack](https://github.com/backnotprop/pstack) adapted to how I work: a short spec, tests, a reviewed PR and proof that it works.
+
 ### Products
 
 - **[Catherby](https://catherby.app/en)** · TypeScript, Postgres. Agents that run a farm's back office: sales, stock, partners, payroll. They ask a human before they move money.
@@ -40,8 +44,11 @@ Reads a letter of credit the way an operations desk does. Reviews the MT700 draf
 **[grain-lineups](https://github.com/JoanDuarte/grain-lineups)** · TypeScript, Cloudflare Workers · [demo](https://grain-lineups.joanduarte.workers.dev)
 Every weekday NABSA publishes the Gran Rosario vessel line-up as a PDF. This stores each edition as a version, computes what changed (sailed, new, ETA moved) and serves it as a web page, a JSON API and an MCP server for Claude.
 
-### How I work
+### For fun
 
-With a team of AI agents on [Orca](https://github.com/stablyai/orca). They follow [jdstack](https://github.com/JoanDuarte/jdstack), [pstack](https://github.com/backnotprop/pstack) adapted to how I work: a short spec, tests, a reviewed PR and proof that it works.
+**[home-lights](https://github.com/JoanDuarte/home-lights)** · Python, YOLO
+A camera sees where I am in my room, two bulbs follow, and they learn when I correct them by hand.
+
+![Left: what the camera sees, me on the treadmill at my desk. Right: a 3D mockup of the same room.](assets/home-lights.png)
 
 [joanduarte.com](https://joanduarte.com) · [LinkedIn](https://www.linkedin.com/in/joanduarte) · [X](https://x.com/jotyduarte)
