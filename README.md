@@ -8,13 +8,13 @@ I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com/en), a soft
 
 With a team of AI agents on [Orca](https://github.com/stablyai/orca). They follow [jdstack](https://github.com/JoanDuarte/jdstack), [pstack](https://github.com/backnotprop/pstack) adapted to how I work: a short spec, tests, a reviewed PR and proof that it works.
 
-### Products
+### Bigges Stevay's Own Products
 
 - **[Catherby](https://catherby.app/en)** · TypeScript, Postgres. Agents that run a farm's back office: sales, stock, partners, payroll. They ask a human before they move money.
 - **[Flare](https://heyflare.app)** · React Native (Expo), LiveKit, ElevenLabs. Voice-first social app on iOS and Android. #3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9).
 - **[Verelyn](https://verelyn.com)** (closed in 2026) · TypeScript, Postgres, MCP. A newsroom of AI agents built around one reader. They compared every report of the same event and sent a briefing at 7 am with its sources.
 
-### Clients
+### Stevay's Clients
 
 - **[RiderX Motos](https://riderxmotos.com)** · Motorcycle dealership. CRM, online store and ads.
 - **[Serrat](https://serratsrl.com.ar)** · Car parts factory. We automated its purchase and sales orders.
