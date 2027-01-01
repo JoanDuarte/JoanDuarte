@@ -8,7 +8,7 @@ I run [Stevay](https://stevay.com/en), a software studio. We build custom softwa
 
 With a team of AI agents on [Orca](https://github.com/stablyai/orca). They follow [jdstack](https://github.com/JoanDuarte/jdstack), [pstack](https://github.com/backnotprop/pstack) adapted to how I work: a short spec, tests, a reviewed PR and proof that it works.
 
-### Bigges Stevay's Own Products
+### Stevay's Products
 
 - **[Catherby](https://catherby.app/en)** · TypeScript, Postgres. Agents that run a farm's back office: sales, stock, partners, payroll. They ask a human before they move money.
 - **[Flare](https://heyflare.app)** · React Native (Expo), LiveKit, ElevenLabs. Voice-first social app on iOS and Android. #3 Product of the Day on [Product Hunt](https://www.producthunt.com/products/flare-9).
