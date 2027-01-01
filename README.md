@@ -2,7 +2,7 @@
 
 [joanduarte.com](https://joanduarte.com) · [LinkedIn](https://www.linkedin.com/in/joanduarte) · [X](https://x.com/jotyduarte)
 
-I'm Joan, from Rosario, Argentina. I run [Stevay](https://stevay.com/en), a software studio. We build custom software and AI agents for companies in agriculture, industry, retail and construction. I talk to the customers and lead engineering, from the first meeting to production.
+I run [Stevay](https://stevay.com/en), a software studio. We build custom software and AI agents for companies in agriculture, industry, retail and construction. I talk to the customers and lead engineering, from the first meeting to production.
 
 ### How I work
 
