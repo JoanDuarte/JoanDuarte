@@ -50,3 +50,6 @@ Every weekday NABSA publishes the Gran Rosario vessel line-up as a PDF. This sto
 
 **[home-lights](https://github.com/JoanDuarte/home-lights)** · Python, YOLO\
 A camera sees where I am in my room, two bulbs follow, and they learn when I correct them by hand.
+
+**[astringent](https://github.com/JoanDuarte/astringent)** · Blood\
+Shortens a prompt before you send it to an AI model, so you pay for fewer tokens. It's Microsoft's LLMLingua-2 in one small program that runs on a Mac, with no Python and no API key.
